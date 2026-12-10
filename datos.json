@@ -5729,7 +5729,8 @@
       },
       "bought": {
         "dia": false,
-        "Carfour": false
+        "Carfour": false,
+        "Costco": true
       },
       "zone": "FRIGO",
       "marketAssignments": [
@@ -8272,7 +8273,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796882241268,
+  "updatedAt": 1796882253681,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
