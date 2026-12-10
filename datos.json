@@ -6318,8 +6318,8 @@
       "values": {
         "otros": 0,
         "Costco": 0,
-        "Lidl": 0,
-        "Mcdona": 2,
+        "Lidl": 2,
+        "Mcdona": 0,
         "Carfour": 6,
         "Amzon": 0,
         "dia": 0
@@ -6340,7 +6340,8 @@
       "zone": "DISPENSA",
       "marketAssignments": [
         "Mcdona",
-        "Carfour"
+        "Carfour",
+        "Lidl"
       ]
     },
     {
@@ -8237,7 +8238,7 @@
       ]
     }
   ],
-  "updatedAt": 1796882079429,
+  "updatedAt": 1796882084966,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
