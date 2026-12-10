@@ -5711,7 +5711,7 @@
       "category": "🍬 AZÚCAR, MERMELADAS Y REPOSTERÍA",
       "values": {
         "otros": 0,
-        "Costco": 2,
+        "Costco": 4,
         "Lidl": 0,
         "Mcdona": 0,
         "Carfour": 1,
@@ -8272,7 +8272,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796882239209,
+  "updatedAt": 1796882241268,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
