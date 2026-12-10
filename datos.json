@@ -6461,7 +6461,7 @@
         "dia": 0
       },
       "bought": {
-        "dia": true
+        "dia": false
       },
       "zone": "DISPENSA",
       "marketAssignments": [
@@ -8274,7 +8274,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901369663,
+  "updatedAt": 1796901440161,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
