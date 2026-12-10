@@ -8334,7 +8334,7 @@
         "dia"
       ],
       "values": {
-        "otros": 0,
+        "otros": 1,
         "Costco": 0,
         "Lidl": 0,
         "Mcdona": 0,
@@ -8354,7 +8354,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796905240676,
+  "updatedAt": 1796905242271,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
