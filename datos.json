@@ -1931,10 +1931,10 @@
         "otros": 0,
         "Costco": 0,
         "Lidl": 0,
-        "Mcdona": 0,
+        "Mcdona": 6,
         "Carfour": 0,
         "Amzon": 0,
-        "dia": 6
+        "dia": 0
       },
       "baseValues": {
         "otros": 0,
@@ -1950,7 +1950,8 @@
       },
       "zone": "FRIGO",
       "marketAssignments": [
-        "dia"
+        "dia",
+        "Mcdona"
       ]
     },
     {
@@ -8282,7 +8283,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901616957,
+  "updatedAt": 1796901620479,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
