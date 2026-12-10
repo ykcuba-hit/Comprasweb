@@ -6354,7 +6354,7 @@
         "otros": 0,
         "Costco": 0,
         "Lidl": 0,
-        "Mcdona": 1,
+        "Mcdona": 0,
         "Carfour": 1,
         "Amzon": 0,
         "dia": 0
@@ -8274,7 +8274,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901237379,
+  "updatedAt": 1796901240854,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
