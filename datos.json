@@ -6319,8 +6319,8 @@
         "otros": 0,
         "Costco": 0,
         "Lidl": 0,
-        "Mcdona": 6,
-        "Carfour": 0,
+        "Mcdona": 0,
+        "Carfour": 6,
         "Amzon": 0,
         "dia": 0
       },
@@ -6335,11 +6335,12 @@
       },
       "bought": {
         "dia": false,
-        "Mcdona": true
+        "Mcdona": false
       },
       "zone": "DISPENSA",
       "marketAssignments": [
-        "Mcdona"
+        "Mcdona",
+        "Carfour"
       ]
     },
     {
@@ -8236,7 +8237,7 @@
       ]
     }
   ],
-  "updatedAt": 1796882043156,
+  "updatedAt": 1796882056176,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
