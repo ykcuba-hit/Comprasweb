@@ -6479,7 +6479,7 @@
         "Mcdona": 0,
         "Carfour": 0,
         "Amzon": 0,
-        "dia": 4
+        "dia": 0
       },
       "baseValues": {
         "otros": 0,
@@ -8274,7 +8274,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901367627,
+  "updatedAt": 1796901369663,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
