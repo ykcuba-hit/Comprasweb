@@ -835,7 +835,7 @@
       },
       "bought": {
         "dia": false,
-        "Costco": true
+        "Costco": false
       },
       "zone": "FRIGO",
       "marketAssignments": [
@@ -8274,7 +8274,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796882255690,
+  "updatedAt": 1796882256572,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
