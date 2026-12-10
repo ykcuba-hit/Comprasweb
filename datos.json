@@ -6378,7 +6378,7 @@
       },
       "bought": {
         "dia": false,
-        "Mcdona": true
+        "Mcdona": false
       },
       "zone": "DISPENSA",
       "marketAssignments": [
@@ -8284,7 +8284,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901675225,
+  "updatedAt": 1796901678726,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
