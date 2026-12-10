@@ -1946,7 +1946,7 @@
         "dia": 1
       },
       "bought": {
-        "dia": true
+        "dia": false
       },
       "zone": "FRIGO",
       "marketAssignments": [
@@ -8282,7 +8282,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901615713,
+  "updatedAt": 1796901616957,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
