@@ -8318,9 +8318,43 @@
       "bought": {
         "otros": false
       }
+    },
+    {
+      "id": "7ac9bd45-45f5-4ff5-b96b-ef8e78281789",
+      "name": "Caldo pollo ... Cuadritos",
+      "category": "🥫 CONSERVAS, SECOS Y DESPENSA",
+      "zone": "ESTANTE",
+      "marketAssignments": [
+        "otros",
+        "Costco",
+        "Lidl",
+        "Mcdona",
+        "Carfour",
+        "Amzon",
+        "dia"
+      ],
+      "values": {
+        "otros": 0,
+        "Costco": 0,
+        "Lidl": 0,
+        "Mcdona": 0,
+        "Carfour": 0,
+        "Amzon": 0,
+        "dia": 0
+      },
+      "baseValues": {
+        "otros": 0,
+        "Costco": 0,
+        "Lidl": 0,
+        "Mcdona": 0,
+        "Carfour": 0,
+        "Amzon": 0,
+        "dia": 0
+      },
+      "bought": {}
     }
   ],
-  "updatedAt": 1796905207784,
+  "updatedAt": 1796905240676,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
