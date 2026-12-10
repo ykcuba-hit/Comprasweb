@@ -5328,7 +5328,7 @@
       "name": "Sazón completo",
       "category": "🧂 SALSAS, ACEITES, ESPECIAS Y CONDIMENTOS",
       "values": {
-        "otros": 1,
+        "otros": 0,
         "Costco": 0,
         "Lidl": 0,
         "Mcdona": 0,
@@ -8284,7 +8284,7 @@
       "bought": {}
     }
   ],
-  "updatedAt": 1796901735050,
+  "updatedAt": 1796901746161,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
