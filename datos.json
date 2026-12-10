@@ -8282,9 +8282,43 @@
         "dia": 0
       },
       "bought": {}
+    },
+    {
+      "id": "0d698c3d-d91b-4706-ac32-cfcf076a6fe8",
+      "name": "Caldo pollo .. Brick",
+      "category": "🥫 CONSERVAS, SECOS Y DESPENSA",
+      "zone": "ESTANTE",
+      "marketAssignments": [
+        "otros",
+        "Costco",
+        "Lidl",
+        "Mcdona",
+        "Carfour",
+        "Amzon",
+        "dia"
+      ],
+      "values": {
+        "otros": 0,
+        "Costco": 0,
+        "Lidl": 0,
+        "Mcdona": 0,
+        "Carfour": 0,
+        "Amzon": 0,
+        "dia": 0
+      },
+      "baseValues": {
+        "otros": 0,
+        "Costco": 0,
+        "Lidl": 0,
+        "Mcdona": 0,
+        "Carfour": 0,
+        "Amzon": 0,
+        "dia": 0
+      },
+      "bought": {}
     }
   ],
-  "updatedAt": 1796901746161,
+  "updatedAt": 1796905191065,
   "lastDevice": "dev-w31vqt-ms32a0xj",
   "zones": [
     "SIN ZONA",
